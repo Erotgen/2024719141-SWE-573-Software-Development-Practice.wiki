@@ -34,7 +34,16 @@ CulinaryGraph is a platform where users can share everything related to food in 
 15. FR-15: User-based searches should be possible, and when a user's profile is accessed, information about which recipes they have contributed to and their location should be available.
 
 ## Non-Functional Requirements
+
 1. NFR-1: The system shall return search results within 2 seconds.NFR-2: The system shall support up to 10,000 concurrent users.
 2. NFR-3: The system shall replicate all database writes to at least two geographically distinct data centers.
 3. NFR-4: All data transmission between client and server shall use TLS 1.2 or higher.
 4. NFR-5: The system shall be fully functional on viewport widths from 320px (mobile) to 2560px (large desktop).
+
+## Class Diagram
+
+<img width="1124" height="1164" alt="image" src="https://github.com/user-attachments/assets/ac4b7148-1d21-4724-b6d1-84b5a281ef03" />
+
+This class diagram was created on the online.visual-paradigm.com website.
+
+
