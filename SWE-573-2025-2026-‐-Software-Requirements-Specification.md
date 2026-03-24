@@ -38,10 +38,4 @@ CulinaryGraph is a platform where users can share everything related to food in 
 3. NFR-4: All data transmission between client and server shall use TLS 1.2 or higher.
 4. NFR-5: The system shall be fully functional on viewport widths from 320px (mobile) to 2560px (large desktop).
 
-## Class Diagram
-
-<img width="1124" height="1164" alt="image" src="https://github.com/user-attachments/assets/ac4b7148-1d21-4724-b6d1-84b5a281ef03" />
-
-This class diagram was created on the online.visual-paradigm.com website.
-
 
